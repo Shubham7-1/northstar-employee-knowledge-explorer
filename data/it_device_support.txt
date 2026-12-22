@@ -1,0 +1,14 @@
+NORTHSTAR SYSTEMS | IT DEVICES AND ACCOUNT SUPPORT GUIDE
+Department: IT
+Policy owner: IT Service Desk
+
+Broken or malfunctioning company laptop: If your work computer fails to start, overheats, has a damaged screen, or stops working, create an IT Service Desk ticket under Hardware > Repair or Replacement. Include the asset tag, symptoms, and a contact number. IT will evaluate the device and determine whether a loaner or replacement is appropriate. Employees must not buy a replacement device on their own and expect reimbursement without prior approval.
+
+Account access: If you forgot your password or cannot sign in, select the password-reset option on the company login page. If the reset fails, submit an Access > Login Issue ticket. The IT team may verify your identity before restoring access.
+
+New software: Employees must request new paid software through Software > Approval in the service portal. A manager and IT must approve the request before installation.
+
+Expected response times: IT acknowledges critical incidents within 2 business hours and ordinary tickets within 1 working day. These are acknowledgement targets, not guaranteed repair times.
+
+Contact: servicedesk@northstar.example. Do not include passwords, recovery codes, or access tokens in ticket descriptions.
+
