@@ -1,0 +1,13 @@
+NORTHSTAR SYSTEMS | INFORMATION SECURITY AND DATA PROTECTION
+Department: Security
+Policy owner: Information Security Team
+
+Suspicious emails or links: If you receive a message that looks like phishing, do not open attachments or enter credentials. Use the company's Report Phishing option. If you have already clicked a suspicious link or entered information, disconnect from unsafe activity, immediately contact security@northstar.example, and inform the IT Service Desk. Do not hide or delay reporting an incident.
+
+Password protection: Use multifactor authentication for company accounts. Never share passwords, one-time passcodes, API keys, or authentication recovery codes through email, chat, or support tickets.
+
+Company data: Keep confidential documents in approved company storage. Do not upload internal files to personal drives or public AI tools without explicit company authorization. Only share information with colleagues who need it for their assigned work.
+
+Lost devices: Report the loss or theft of a company laptop or phone to Information Security and IT as soon as discovered. Include the asset identifier if known, but never send account credentials.
+
+Retention and disposal: Follow the approved records retention schedule and secure deletion instructions. This short training document does not specify exact retention durations for individual data categories.
